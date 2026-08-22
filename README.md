@@ -8,6 +8,6 @@ Minecraft's code actually **checks if you made a change, but doesn't actually us
 
 So what I did is add an **if statement** (and restructure the code a bit), so this is no longer an issue.
 
-Check us out on [Modrinth](https://modrinth.com/mod/do-i-reload)!
+Check us out on [Modrinth](https://modrinth.com/mod/do-i-reload) and [CurseForge](https://www.curseforge.com/minecraft/mc-mods/do-i-reload)!
 
 
