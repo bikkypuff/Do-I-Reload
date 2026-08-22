@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "do-i-reload",
+	"version": "1.0.0",
+	"name": "Do I Reload?",
+	"description": "The mod that disables resource pack reloading when not needed.",
+	"authors": [
+		"bikkypuff"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/do-i-reload",
+		"sources": "https://github.com/bikkypuff/Do-I-Reload"
+	},
+	"license": "GNU LGPL 2.1",
+	"icon": "assets/do-i-reload/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.doireload.DoIReload"
+		],
+		"client": [
+			"com.doireload.client.DoIReloadClient"
+		]
+	},
+	"mixins": [
+		"do-i-reload.mixins.json",
+		{
+			"config": "do-i-reload.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
